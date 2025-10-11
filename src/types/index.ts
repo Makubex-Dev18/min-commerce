@@ -4,6 +4,10 @@ export interface Product {
   price: number;
   imageUrl: string;
   category: string;
-  onSale: boolean;
+  onSale?: boolean;
   salesPrice?: number;
+}
+export interface CartItem {
+  product: Product;
+  quantity: number;
 }
